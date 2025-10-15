@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Counter_MV.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout x:Name="placeForNewCounters"
+                            Spacing="10"
+                            Padding="20" >
+
+            <Button Text="Dodaj nowy licznik"
+                Clicked="AddNewCounterButton_Clicked"
+                HorizontalOptions="Center" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+    
+
+</ContentPage>

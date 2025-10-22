@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Counter_MV")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+87ea37fd57fc7300ba65f23d5a72de5100f9e460")]
 [assembly: System.Reflection.AssemblyProductAttribute("Counter_MV")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Counter_MV")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

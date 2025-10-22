@@ -3,12 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\mikit\\Downloads\\Counter_MV\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A3BFB349-37A8-4E32-B8A6-10030045710F}|Counter_MV\\Counter_MV.csproj|c:\\users\\mikit\\downloads\\counter_mv\\counter_mv\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A3BFB349-37A8-4E32-B8A6-10030045710F}|Counter_MV\\Counter_MV.csproj|solutionrelative:counter_mv\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A3BFB349-37A8-4E32-B8A6-10030045710F}|Counter_MV\\Counter_MV.csproj|c:\\users\\mikit\\downloads\\counter_mv\\counter_mv\\views\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3BFB349-37A8-4E32-B8A6-10030045710F}|Counter_MV\\Counter_MV.csproj|solutionrelative:counter_mv\\views\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A3BFB349-37A8-4E32-B8A6-10030045710F}|Counter_MV\\Counter_MV.csproj|c:\\users\\mikit\\downloads\\counter_mv\\counter_mv\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{A3BFB349-37A8-4E32-B8A6-10030045710F}|Counter_MV\\Counter_MV.csproj|solutionrelative:counter_mv\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{A3BFB349-37A8-4E32-B8A6-10030045710F}|Counter_MV\\Counter_MV.csproj|c:\\users\\mikit\\downloads\\counter_mv\\counter_mv\\models\\counter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3BFB349-37A8-4E32-B8A6-10030045710F}|Counter_MV\\Counter_MV.csproj|solutionrelative:counter_mv\\models\\counter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3BFB349-37A8-4E32-B8A6-10030045710F}|Counter_MV\\Counter_MV.csproj|c:\\users\\mikit\\downloads\\counter_mv\\counter_mv\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A3BFB349-37A8-4E32-B8A6-10030045710F}|Counter_MV\\Counter_MV.csproj|solutionrelative:counter_mv\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3BFB349-37A8-4E32-B8A6-10030045710F}|Counter_MV\\Counter_MV.csproj|c:\\users\\mikit\\downloads\\counter_mv\\counter_mv\\views\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A3BFB349-37A8-4E32-B8A6-10030045710F}|Counter_MV\\Counter_MV.csproj|solutionrelative:counter_mv\\views\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3BFB349-37A8-4E32-B8A6-10030045710F}|Counter_MV\\Counter_MV.csproj|c:\\users\\mikit\\downloads\\counter_mv\\counter_mv\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3BFB349-37A8-4E32-B8A6-10030045710F}|Counter_MV\\Counter_MV.csproj|solutionrelative:counter_mv\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3BFB349-37A8-4E32-B8A6-10030045710F}|Counter_MV\\Counter_MV.csproj|c:\\users\\mikit\\downloads\\counter_mv\\counter_mv\\counter_mv.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A3BFB349-37A8-4E32-B8A6-10030045710F}|Counter_MV\\Counter_MV.csproj|solutionrelative:counter_mv\\counter_mv.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mikit\\Downloads\\Counter_MV\\Counter_MV\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -26,11 +42,61 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\mikit\\Downloads\\Counter_MV\\Counter_MV\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "Counter_MV\\AppShell.xaml.cs",
+              "ToolTip": "C:\\Users\\mikit\\Downloads\\Counter_MV\\Counter_MV\\AppShell.xaml.cs",
+              "RelativeToolTip": "Counter_MV\\AppShell.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T14:43:10.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Counter.cs",
+              "DocumentMoniker": "C:\\Users\\mikit\\Downloads\\Counter_MV\\Counter_MV\\Models\\Counter.cs",
+              "RelativeDocumentMoniker": "Counter_MV\\Models\\Counter.cs",
+              "ToolTip": "C:\\Users\\mikit\\Downloads\\Counter_MV\\Counter_MV\\Models\\Counter.cs",
+              "RelativeToolTip": "Counter_MV\\Models\\Counter.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAQwAsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T13:59:42.06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Counter_MV.csproj",
+              "DocumentMoniker": "C:\\Users\\mikit\\Downloads\\Counter_MV\\Counter_MV\\Counter_MV.csproj",
+              "RelativeDocumentMoniker": "Counter_MV\\Counter_MV.csproj",
+              "ToolTip": "C:\\Users\\mikit\\Downloads\\Counter_MV\\Counter_MV\\Counter_MV.csproj",
+              "RelativeToolTip": "Counter_MV\\Counter_MV.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-22T13:58:36.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\mikit\\Downloads\\Counter_MV\\Counter_MV\\AppShell.xaml",
+              "RelativeDocumentMoniker": "Counter_MV\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\mikit\\Downloads\\Counter_MV\\Counter_MV\\AppShell.xaml",
+              "RelativeToolTip": "Counter_MV\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAlwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-22T13:57:58.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "App.xaml",
               "DocumentMoniker": "C:\\Users\\mikit\\Downloads\\Counter_MV\\Counter_MV\\App.xaml",
               "RelativeDocumentMoniker": "Counter_MV\\App.xaml",
@@ -42,7 +108,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 6,
               "Title": "App.g.i.cs",
               "DocumentMoniker": "C:\\Users\\mikit\\Downloads\\Counter_MV\\Counter_MV\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
               "RelativeDocumentMoniker": "Counter_MV\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
@@ -50,34 +116,32 @@
               "RelativeToolTip": "Counter_MV\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
               "ViewState": "AgIAADsAAAAAAAAAAAAnwEQAAABEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-15T17:11:53.913Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-15T17:11:53.913Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "MainPage.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\mikit\\Downloads\\Counter_MV\\Counter_MV\\MainPage.xaml.cs",
-              "RelativeDocumentMoniker": "Counter_MV\\MainPage.xaml.cs",
-              "ToolTip": "C:\\Users\\mikit\\Downloads\\Counter_MV\\Counter_MV\\MainPage.xaml.cs",
-              "RelativeToolTip": "Counter_MV\\MainPage.xaml.cs",
-              "ViewState": "AgIAANAAAAAAAAAAAADwv98AAAABAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\mikit\\Downloads\\Counter_MV\\Counter_MV\\Views\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "Counter_MV\\Views\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\mikit\\Downloads\\Counter_MV\\Counter_MV\\Views\\MainPage.xaml.cs",
+              "RelativeToolTip": "Counter_MV\\Views\\MainPage.xaml.cs",
+              "ViewState": "AgIAALAAAAAAAAAAAAAswMMAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-08T16:18:35.78Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "MainPage.xaml",
-              "DocumentMoniker": "C:\\Users\\mikit\\Downloads\\Counter_MV\\Counter_MV\\MainPage.xaml",
-              "RelativeDocumentMoniker": "Counter_MV\\MainPage.xaml",
-              "ToolTip": "C:\\Users\\mikit\\Downloads\\Counter_MV\\Counter_MV\\MainPage.xaml",
-              "RelativeToolTip": "Counter_MV\\MainPage.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\mikit\\Downloads\\Counter_MV\\Counter_MV\\Views\\MainPage.xaml",
+              "RelativeDocumentMoniker": "Counter_MV\\Views\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\mikit\\Downloads\\Counter_MV\\Counter_MV\\Views\\MainPage.xaml",
+              "RelativeToolTip": "Counter_MV\\Views\\MainPage.xaml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAQwA8AAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-08T16:14:40.103Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-08T16:14:40.103Z"
             }
           ]
         }
